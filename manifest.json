@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.0",
   "archivos": [
     {
       "ruta": "config/dreamdisplays/config.toml",
@@ -332,18 +332,6 @@
       "ruta": "config/trender.json",
       "tam": 47,
       "sha256": "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
-    },
-    {
-      "ruta": "config/voicechat/category-volumes.properties",
-      "tam": 46,
-      "sha256": "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56",
-      "inicial": true
-    },
-    {
-      "ruta": "config/voicechat/player-volumes.properties",
-      "tam": 44,
-      "sha256": "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96",
-      "inicial": true
     },
     {
       "ruta": "config/voicechat/translations.properties",
