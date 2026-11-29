@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.2",
   "archivos": [
     {
       "ruta": "config/dreamdisplays/config.toml",
@@ -92,11 +92,6 @@
       "sha256": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
     },
     {
-      "ruta": "config/fabric/indigo-renderer.properties",
-      "tam": 290,
-      "sha256": "e20ce77f376120af1928efd388ec39c450c09172721cfda941f1a0f6ba6774ab"
-    },
-    {
       "ruta": "config/fancymenu/assets/desconectarse.png",
       "tam": 4320,
       "sha256": "07b7dd9c1eef8bb3a26544129ca5159972a0503dfcb62884fc7376dc77f453ca"
@@ -143,8 +138,8 @@
     },
     {
       "ruta": "config/fancymenu/customizablemenus.txt",
-      "tam": 837,
-      "sha256": "7c4bd6d5d714f677c24acbc0d32d43da2f899aa3dec72eebe2d9276c5204b246"
+      "tam": 866,
+      "sha256": "eee16e918665d23bcf3a9e28c0ad6daf3051f9be18b1b225cfa837c2c51f3892"
     },
     {
       "ruta": "config/fancymenu/customization/drippy_loading_overlay_layout.txt",
@@ -158,8 +153,8 @@
     },
     {
       "ruta": "config/fancymenu/customization/options_screen2_layout.txt",
-      "tam": 54506,
-      "sha256": "e84a282b907c6732abcd919e5bf40ad2b851e53ca1fda002a7deedb89e507908"
+      "tam": 54559,
+      "sha256": "99023f375e716113d10e6aa262bc078da5b65a58a3536a4074b2ec567fe2fb91"
     },
     {
       "ruta": "config/fancymenu/customization/pause_screen_layout.txt",
@@ -188,8 +183,8 @@
     },
     {
       "ruta": "config/fancymenu/options.txt",
-      "tam": 4399,
-      "sha256": "486337a79518ca800d11909a69d427fb31e89b0b5562ce7f72add6f90ff7c568"
+      "tam": 4398,
+      "sha256": "438f8a955752ac154f8a1ac27ef8e8eca4260018371564139a13a8610cc6915b"
     },
     {
       "ruta": "config/fancymenu/ui_themes/cherry_blossom.json",
@@ -247,6 +242,11 @@
       "sha256": "a2091a291309db8920c8a80e913ed31c24c29687d8cd25ac18076ad85a90ddb8"
     },
     {
+      "ruta": "config/forgeconfigapiport.toml",
+      "tam": 523,
+      "sha256": "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450"
+    },
+    {
       "ruta": "config/immediatelyfast.json",
       "tam": 1114,
       "sha256": "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
@@ -277,15 +277,25 @@
       "sha256": "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
     },
     {
+      "ruta": "config/mobspawncontroller/rules.json",
+      "tam": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
       "ruta": "config/modmenu.json",
       "tam": 840,
       "sha256": "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b",
       "inicial": true
     },
     {
+      "ruta": "config/ruleta/tab/logo.png",
+      "tam": 229518,
+      "sha256": "99836c4b14a1e42ef99316ccc144ea801653b45567c30fa0d16f7b210a2c2ca0"
+    },
+    {
       "ruta": "config/ruleta.json",
-      "tam": 350,
-      "sha256": "4b40ded57ebb0e8a3f8e91bc5cefe2e494404a1d125c4c41cb4a0909623e5355"
+      "tam": 820,
+      "sha256": "2289907042eb4a929c78249bc08a6b7e624d69ad8a087375054d54f0da0eb26d"
     },
     {
       "ruta": "config/ruleta_cliente.json",
@@ -307,6 +317,11 @@
       "ruta": "config/supernova.json",
       "tam": 524,
       "sha256": "cdbc8f9d403cb2d7580f3d550054943f741e5717c4190e0306bc37612375555f"
+    },
+    {
+      "ruta": "config/supernova_castle_loot.json",
+      "tam": 959,
+      "sha256": "dc4902b24968bcc71b1f664b2a998292daba08dbf284638dc9c684751934617c"
     },
     {
       "ruta": "config/transition.json",
