@@ -22,5 +22,32 @@
     "descuento_maximo": 20,
     "experiencia_descuento": 10,
     "costo_regenerar": 2
+  },
+  "dificultad": {
+    "ojos_segundos": 180
+  },
+  "hermandades": {
+    "firmas_minimas": 3
+  },
+  "luz": {
+    "alcance_maximo": 64,
+    "ms_por_tick": 10,
+    "max_puntos": 100000
+  },
+  "inventarios": {
+    "cada_minutos": 10,
+    "muertes": 10,
+    "automaticas": 3,
+    "a_mano": 10,
+    "antes_de_devolver": 5
+  },
+  "meteoritos": {
+    "solos": true,
+    "cada": 20,
+    "cerca": 90,
+    "crater": true,
+    "fuego": true,
+    "golpe": true,
+    "dano": 20.0
   }
 }
