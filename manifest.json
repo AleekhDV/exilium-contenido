@@ -137,11 +137,6 @@
       "sha256": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
     },
     {
-      "ruta": "config/exilium-news-read.json",
-      "tam": 109,
-      "sha256": "bf81cdc4c629971e744b737133fee9a5782d9ae5225e4bb8fae6c5bf9d422dd1"
-    },
-    {
       "ruta": "config/exilium-news-server.json",
       "tam": 226,
       "sha256": "d950556ffaac00427fcaf882261f69a76a70db51a2c786afb61a6ac88fa1af9f"
@@ -297,11 +292,6 @@
       "sha256": "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
     },
     {
-      "ruta": "config/fancymenu/user_variables.db",
-      "tam": 23,
-      "sha256": "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
-    },
-    {
       "ruta": "config/fancymenu/video_element_controller_metas.json",
       "tam": 642,
       "sha256": "aa2cee351ead3ea519eaa50d26c15a96d725ffc65a73cb6f335c75266e07fe84"
@@ -374,7 +364,8 @@
     {
       "ruta": "config/modmenu.json",
       "tam": 840,
-      "sha256": "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b"
+      "sha256": "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b",
+      "inicial": true
     },
     {
       "ruta": "config/resourceful-config-web.json",
@@ -397,11 +388,6 @@
       "sha256": "c67c3bef3203a346d0ef6f80e1533b88cf458ba9c5e37e57f2700ba31979b380"
     },
     {
-      "ruta": "config/sodium-fingerprint.json",
-      "tam": 427,
-      "sha256": "50fc5683bf133d5794004e49e51a6816074ac96e95b8d0e672de1b68947f667c"
-    },
-    {
       "ruta": "config/sodium-mixins.properties",
       "tam": 258,
       "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
@@ -409,7 +395,8 @@
     {
       "ruta": "config/sodium-options.json",
       "tam": 758,
-      "sha256": "b4e3ac4a4ccc51160690b8727fd9d9536a31287279b052efe780b0dac486e2b6"
+      "sha256": "b4e3ac4a4ccc51160690b8727fd9d9536a31287279b052efe780b0dac486e2b6",
+      "inicial": true
     },
     {
       "ruta": "config/supernova.json",
@@ -444,32 +431,32 @@
     {
       "ruta": "config/voicechat/category-volumes.properties",
       "tam": 46,
-      "sha256": "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
+      "sha256": "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56",
+      "inicial": true
     },
     {
       "ruta": "config/voicechat/player-volumes.properties",
       "tam": 44,
-      "sha256": "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
+      "sha256": "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96",
+      "inicial": true
     },
     {
       "ruta": "config/voicechat/translations.properties",
       "tam": 1182,
-      "sha256": "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
-    },
-    {
-      "ruta": "config/voicechat/username-cache.json",
-      "tam": 2,
-      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      "sha256": "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1",
+      "inicial": true
     },
     {
       "ruta": "config/voicechat/voicechat-client.properties",
       "tam": 5106,
-      "sha256": "d67ea4f40efb9da19cf44785922f944c0fc38a44fcd979f365fff1cf36548984"
+      "sha256": "d67ea4f40efb9da19cf44785922f944c0fc38a44fcd979f365fff1cf36548984",
+      "inicial": true
     },
     {
       "ruta": "config/voicechat/voicechat-server.properties",
       "tam": 3072,
-      "sha256": "a23c55534c796d5e04d4cba6f8cae3b380a12229d2f7ca5d487c3d191e6d333e"
+      "sha256": "a23c55534c796d5e04d4cba6f8cae3b380a12229d2f7ca5d487c3d191e6d333e",
+      "inicial": true
     },
     {
       "ruta": "config/waterconfig.toml",
@@ -484,42 +471,50 @@
     {
       "ruta": "config/xaero/lib/client.cfg",
       "tam": 26,
-      "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+      "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
+      "inicial": true
     },
     {
       "ruta": "config/xaero/lib/common.cfg",
       "tam": 236,
-      "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+      "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2",
+      "inicial": true
     },
     {
       "ruta": "config/xaero/lib/profiles/default.cfg",
       "tam": 121,
-      "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+      "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907",
+      "inicial": true
     },
     {
       "ruta": "config/xaero/lib/server_profiles/default.cfg",
       "tam": 75,
-      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "inicial": true
     },
     {
       "ruta": "config/xaero/world-map/client.cfg",
       "tam": 521,
-      "sha256": "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+      "sha256": "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d",
+      "inicial": true
     },
     {
       "ruta": "config/xaero/world-map/common.cfg",
       "tam": 141,
-      "sha256": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+      "sha256": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d",
+      "inicial": true
     },
     {
       "ruta": "config/xaero/world-map/profiles/default.cfg",
       "tam": 1619,
-      "sha256": "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+      "sha256": "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf",
+      "inicial": true
     },
     {
       "ruta": "config/xaero/world-map/server_profiles/default.cfg",
       "tam": 75,
-      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "inicial": true
     },
     {
       "ruta": "config/xaeropatreon.txt",
@@ -534,182 +529,8 @@
     {
       "ruta": "config/zoomify.json",
       "tam": 708,
-      "sha256": "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
-    },
-    {
-      "ruta": "data/fabricDefaultResourcePacks.dat",
-      "tam": 816,
-      "sha256": "c82248af95e8ec2fcaaaee453d37eeef83db6d1aeb3ac4db9740fc01a6ddbaea"
-    },
-    {
-      "ruta": "fancymenu_data/action_favorites.json",
-      "tam": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "ruta": "fancymenu_data/browser_audio_settings.json",
-      "tam": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "ruta": "fancymenu_data/browser_video_settings.json",
-      "tam": 20,
-      "sha256": "3cee17cc52c3e27f86e2e26cc41a07191d45b66a8d31dd0c6e54efba343f0f46"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_MGI4Yzk3ZWItYjMzMi00MGI2LWIyZjEtOTBlZThkYTZmM2JiLTE3OTM3NDY1OTMwMTg.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_MmViYjM2ZmYtYjgzMy00M2RhLTliYjQtNGI1MDk1OGQ2ZGY4LTE3OTM4NTc4NDA3MDg.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_MTlkOGZmZWQtMjUwZS00NWZlLWFmYWItZDUwY2Y5N2Q4NTVkLTE3OTM3NDYwNTgwNjE.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_MTU1NGZjY2UtOTIwMS00ZTI1LWJkMTktMjlhMGE0MmUwNTEzLTE3OTM3NTYyMzI2MjE.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_MWExZjBmNWQtMGQzZC00MGNlLWI4NTUtZGU0MWFmYTRmZTAyLTE3OTM3NjI3MzUxMzY.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_NGFlNWQ0NTQtMjM2YS00OWQ5LTgzZTUtYTlkMTQ2MmQzOTcxLTE3OTM3NTEzNjkwMTg.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_NWIzN2UzNzktY2QwZC00ODk5LTkyMzgtODE1YzFhYzFmNDYzLTE3OTM3NjI2ODA1OTU.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_ODlhYjc2MDktNWVhNi00OTJjLWIzODQtMjk0YmFkMjYzMGRiLTE3OTM3NTk1MDc1MDI.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_OGE2YWRiNTUtMzAwYy00YzFhLTgzOGUtZTZjYWVjYTBkY2VmLTE3OTM3NTYyMTM0Mjg.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_OTY1NWZlMDktZGEwYS00ZGNhLWIxOWMtOTc2NzVlYzkwNDRjLTE3OTM3NDY3MTY0MTU.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_ZGFlMjU1NDQtZmIzZi00YmE5LWFhYTgtOWUxMzVmODE5MmRhLTE3OTM3NTk5NDI0NTc.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_ZThjYTRjMmItYWIwZC00ZTRmLWE0ZGQtZWY3MWRhY2RlY2QzLTE3OTM3NDYyNTI2ODg.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_ZWFhZDJiODQtZTNhNS00YTYyLWE0NDUtYmQ1YTZkZWJmNGQwLTE3OTM3NTYwMDkyMzc.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_leveling_ZWUyNDMyM2UtNzkxMi00ZWVlLTg2MmItOTI5Y2JmYjUxMWUwLTE3OTM3NTkwMTY5NDI.json",
-      "tam": 1619,
-      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save.json",
-      "tam": 260,
-      "sha256": "f5854c99c585c477158774b3efb735f29bd80c5377dc31139ada5ab112406bcc"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_MGI4Yzk3ZWItYjMzMi00MGI2LWIyZjEtOTBlZThkYTZmM2JiLTE3OTM3NDY1OTMwMTg.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_MmViYjM2ZmYtYjgzMy00M2RhLTliYjQtNGI1MDk1OGQ2ZGY4LTE3OTM4NTc4NDA3MDg.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_MTlkOGZmZWQtMjUwZS00NWZlLWFmYWItZDUwY2Y5N2Q4NTVkLTE3OTM3NDYwNTgwNjE.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_MTU1NGZjY2UtOTIwMS00ZTI1LWJkMTktMjlhMGE0MmUwNTEzLTE3OTM3NTYyMzI2MjE.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_MWExZjBmNWQtMGQzZC00MGNlLWI4NTUtZGU0MWFmYTRmZTAyLTE3OTM3NjI3MzUxMzY.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_NGFlNWQ0NTQtMjM2YS00OWQ5LTgzZTUtYTlkMTQ2MmQzOTcxLTE3OTM3NTEzNjkwMTg.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_NWIzN2UzNzktY2QwZC00ODk5LTkyMzgtODE1YzFhYzFmNDYzLTE3OTM3NjI2ODA1OTU.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_ODlhYjc2MDktNWVhNi00OTJjLWIzODQtMjk0YmFkMjYzMGRiLTE3OTM3NTk1MDc1MDI.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_OGE2YWRiNTUtMzAwYy00YzFhLTgzOGUtZTZjYWVjYTBkY2VmLTE3OTM3NTYyMTM0Mjg.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_OTY1NWZlMDktZGEwYS00ZGNhLWIxOWMtOTc2NzVlYzkwNDRjLTE3OTM3NDY3MTY0MTU.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_ZGFlMjU1NDQtZmIzZi00YmE5LWFhYTgtOWUxMzVmODE5MmRhLTE3OTM3NTk5NDI0NTc.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_ZThjYTRjMmItYWIwZC00ZTRmLWE0ZGQtZWY3MWRhY2RlY2QzLTE3OTM3NDYyNTI2ODg.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_ZWFhZDJiODQtZTNhNS00YTYyLWE0NDUtYmQ1YTZkZWJmNGQwLTE3OTM3NTYwMDkyMzc.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/buddy/buddy_save_ZWUyNDMyM2UtNzkxMi00ZWVlLTg2MmItOTI5Y2JmYjUxMWUwLTE3OTM3NTkwMTY5NDI.json",
-      "tam": 380,
-      "sha256": "358d0bfeaa7416a29c0b1d9d80471d9c1f2b55ffcc5d521ee8db10e1595c417e"
-    },
-    {
-      "ruta": "fancymenu_data/last_world.fmdata",
-      "tam": 147,
-      "sha256": "f8e86162cd1c7d91c7c2bb08e831eb16a80d41d8a1c2dc9a3cb1cb56baaff46b"
+      "sha256": "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36",
+      "inicial": true
     },
     {
       "ruta": "mods/cloth-config-15.0.140-fabric.jar",
@@ -781,11 +602,6 @@
       "ruta": "mods/geckolib-fabric-1.21.1-4.9.2.jar",
       "tam": 660416,
       "sha256": "eac4cf55e1cb99b22cb91ea87c774d2a670c1711a80f4aff50e6ad56b6c58e7e"
-    },
-    {
-      "ruta": "mods/Gnetum-4.6.5+1.21.1-fabric.jar.disabled",
-      "tam": 101963,
-      "sha256": "0b0ad43ad0d43d42d7f285ab4faa0727dd980511cbd9f462f4a3ba4bca2aaf82"
     },
     {
       "ruta": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
@@ -862,436 +678,6 @@
       "ruta": "mods/zoomify-2.15.1+1.21.1.jar",
       "tam": 874396,
       "sha256": "7196141c5abf8a1ead6fb7fff99383938c0fdb882bd1e2a31cdedd01903f6b89"
-    },
-    {
-      "ruta": "svr/data/globals.yml",
-      "tam": 14,
-      "sha256": "4b7d84f96ec1a2ac25165c066c0d14dccd89f990085b8c1b370ba15dbe9ca0d1"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/dedsafio$dulce_azar/cache_1/-1_-1.xwmc.outdated",
-      "tam": 133326,
-      "sha256": "8b70c58be4c1007caa121e4dc643c3cbafdaa4309a3e861a4a20da7e9f7d1139"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/dedsafio$dulce_azar/cache_1/-1_0.xwmc.outdated",
-      "tam": 60484,
-      "sha256": "474f39fd67399819b49f77b31196fabec41efa0d69a476be3ca92d1151cba06d"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/dedsafio$dulce_azar/cache_1/0_-1.xwmc.outdated",
-      "tam": 100313,
-      "sha256": "5533ffc6392b97752a73aedd9ec5502dec19afce6f250d6fd8a4778f4a3a1fd9"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/dedsafio$dulce_azar/cache_1/0_0.xwmc.outdated",
-      "tam": 106868,
-      "sha256": "5a3d0be551a5bdbc7004a27bd0c23a1586a786a97d9163aae8ff0ce606f08882"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/dedsafio$dulce_azar/dimension_config.txt",
-      "tam": 53,
-      "sha256": "3e5f092677cd2d490999e2d29a3e6e512ba0598ca882ffc80daa255983cb8c61"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/null/cache_1/-1_-1.xwmc",
-      "tam": 332740,
-      "sha256": "d71abb84e9ca6419b1101c839a29b605b88d09756707effe4c8fac33665c4362"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/null/cache_1/-1_0.xwmc",
-      "tam": 318724,
-      "sha256": "b2b02271091b094bed5a3456a8b15494087f4911f9a622c38d50435f86d655d7"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/null/cache_1/-2_-1.xwmc.outdated",
-      "tam": 403988,
-      "sha256": "348cb63ea46b78641d4a4c8ab25f698e4e177bb54fb419f57389b986d37a7b01"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/null/cache_1/-2_0.xwmc.outdated",
-      "tam": 358996,
-      "sha256": "e0c57ce53d1acec7c51eaf7c74d298d95c213e83e165d3feba8182e52b439609"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/null/cache_1/0_-1.xwmc.outdated",
-      "tam": 325937,
-      "sha256": "fec229f6a8c27458b53a7a4063fa33b97652638e8bed65dc4747fdda40adfc96"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/null/cache_1/0_-2.xwmc.outdated",
-      "tam": 332492,
-      "sha256": "fa77b52b112a7f8c9a8a5db509891a991ec2e783bc9126093eed84efde3cb332"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/null/cache_1/0_0.xwmc.outdated",
-      "tam": 206318,
-      "sha256": "eccfed109705848c10ee01575877937997b16a8a7ab8dc64d461bf1ab4bbd9df"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/null/dimension_config.txt",
-      "tam": 53,
-      "sha256": "ba583361beeea8e14375f9f82abce882f3e0fae27497c2ff449121938087c41a"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/cache_1/-1_-1.xwmc.outdated",
-      "tam": 73055,
-      "sha256": "a48199120776d91060ad965de6847501789fdd1c6b5c732f0ed6383fa47050bc"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/cache_1/-1_-2.xwmc.outdated",
-      "tam": 5313,
-      "sha256": "4eda5b08da088ae53fe4bc88d744ec6079d189d62fd4be3e857009cc31dc6413"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/cache_1/-1_0.xwmc",
-      "tam": 47731,
-      "sha256": "7e596a202d285d7ecc726c0413d5bd5a3cc3468d570e00ea84bc9563b2138b38"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/cache_1/-1_1.xwmc",
-      "tam": 102124,
-      "sha256": "dfca38fc79d9a25cc40469cfc04b7d6d8b6fc8733ca66d9e61908e01bce137ed"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/cache_1/0_-1.xwmc.outdated",
-      "tam": 89775,
-      "sha256": "135ce179fe78b3ec55959711dfa9f760fe1bd0f537ba4afd37a68910cc98986c"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/cache_1/0_-2.xwmc.outdated",
-      "tam": 4881,
-      "sha256": "1eeb62fd9cde3ff26b58bb49b090fdaf49ff83e2b39883469735648b954c426b"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/cache_1/0_0.xwmc.outdated",
-      "tam": 102918,
-      "sha256": "3326372c31ef3ec9aa302ef07e15ea43c16294ddda88741259d9c9ec172db1ec"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/cache_1/0_1.xwmc",
-      "tam": 132109,
-      "sha256": "1df071daa2f7bfa37d697c8af227ac25e2cc0e0f66dbd7e7f5f56a529e786cf6"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/ruleta$limbo/dimension_config.txt",
-      "tam": 46,
-      "sha256": "1f1fe2751ed3da73c80e64cf541eaa78033770143938c5b09f58e5b7fbf6d544"
-    },
-    {
-      "ruta": "xaero/world-map/EXILIUM I/server_config.txt",
-      "tam": 247,
-      "sha256": "bd07cf5e7e8b15ea02b47a091c02971f44a6b3c1eac2ae9d8841715bae3f7671"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/dimension_config.txt",
-      "tam": 53,
-      "sha256": "3e5f092677cd2d490999e2d29a3e6e512ba0598ca882ffc80daa255983cb8c61"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/mw$-1606166702/-1_-1.zip",
-      "tam": 36629,
-      "sha256": "aa047957d06f71cf12bfc66f0fc45d088a88471d1f5a6b9fff36f90054e91dbc"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/mw$-1606166702/-1_0.zip",
-      "tam": 8442,
-      "sha256": "b4a89e2fad831bd9b3b45ad71c88b100d329d86ed17786240f011f5c88224f51"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/mw$-1606166702/0_-1.zip",
-      "tam": 18032,
-      "sha256": "f5c60d351e0b32e024d6d0f1cfd68ed7f8928fe4c1169c9ba51bcd0599d59b26"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/mw$-1606166702/0_0.zip",
-      "tam": 4012,
-      "sha256": "5b510a2dde61d5887b9ba4ca2c230428f2345f63b83a3f3e3d0a6385743d9066"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/mw$-1606166702/cache_1/-1_-1.xwmc.outdated",
-      "tam": 40776,
-      "sha256": "61d5e25cd26a518b4ec7b4adc877bbe540ae2b7da831493293fce9be459b6ab8"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/mw$-1606166702/cache_1/-1_0.xwmc.outdated",
-      "tam": 16868,
-      "sha256": "e734c60f778fb4478cd2bd249951f009df7d758346d4f9ba4c3a116b2a9c531c"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/mw$-1606166702/cache_1/0_-1.xwmc.outdated",
-      "tam": 19736,
-      "sha256": "2ec853dfac123449221dcdbdbaa1f1417e14e89aee8d04201e546ec3cefeadf1"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/dedsafio$dulce_azar/mw$-1606166702/cache_1/0_0.xwmc.outdated",
-      "tam": 8131,
-      "sha256": "fa60c75f2b9f4b0721a31d7ebc2578cec67a3b6c44619c162a552cf059482c7f"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/dimension_config.txt",
-      "tam": 53,
-      "sha256": "ba583361beeea8e14375f9f82abce882f3e0fae27497c2ff449121938087c41a"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/-1_-1.zip",
-      "tam": 27307,
-      "sha256": "0f30a21671463658e9b2123f37260c8c33fd4d288af9d542e22b4c90753d6cb5"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/-1_0.zip",
-      "tam": 41265,
-      "sha256": "2169d7409024d7bf1d603b06c3008fffb2452558556d8d920b438a94f220f66f"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/0_-1.zip",
-      "tam": 78208,
-      "sha256": "082e4b094328b725483d613c8b602b7669bc0760dc8fba52726e3ebc013ee0bc"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/0_0.zip",
-      "tam": 37417,
-      "sha256": "043fabf75765853e052d4c8980e50d071dd16a049075d21eb884c5df4a2b1470"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/1_-1.zip",
-      "tam": 7271,
-      "sha256": "1c4376ed44f83c650a035f708144407916c265c9ced593de4a6737d6b1d726d9"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/2_4.zip",
-      "tam": 20425,
-      "sha256": "0a5d4c6ec1984af2837d87fee0c879e9bacd137d28b0be06edb5d323499cf8e5"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/2_5.zip",
-      "tam": 13094,
-      "sha256": "990b493894747d1f7219b199b10c5f20c166a33093381f3fdeec335755322916"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/3_4.zip",
-      "tam": 71512,
-      "sha256": "d6af3d6c843869e7d3d6520ea4cb33a802bb02f614e05d05c08da8657dc79861"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/3_5.zip",
-      "tam": 43408,
-      "sha256": "b06dd512f6018dfa9120d974c76794133d4e2ae5304a0595bfffab2e1de44dda"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/-1_-1.xwmc.outdated",
-      "tam": 46550,
-      "sha256": "d576e54362725e8f96eee4c08ef944add3cf201b095251353bea90bcf5a8c6aa"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/-1_0.xwmc",
-      "tam": 69311,
-      "sha256": "ed0de2bcd8a5734f1c8c2549ac24e5dbfc3c0e866584f1dba40e7429fd06ec88"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/0_-1.xwmc.outdated",
-      "tam": 141376,
-      "sha256": "14bcdcdaf1629ea72d1e9cf46bb265bbbd898916fef997163bd2c76a66bac868"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/0_0.xwmc",
-      "tam": 56799,
-      "sha256": "30bcca4c922e906728e40cf7329a5469dbd9c9eb4727d97490a19d9261a1cf29"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/1_-1.xwmc",
-      "tam": 16463,
-      "sha256": "cc0885293aefa33a681caf4231692cefaa4ee678e535a42c209a7277c136914d"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/2_4.xwmc",
-      "tam": 38730,
-      "sha256": "d66d9faa56b4a729a3f7425cf9490f0b4a011d5b02175ae11b9ad78cb23c575f"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/2_5.xwmc",
-      "tam": 21158,
-      "sha256": "dfc0cb268bc9ac8aed5fd62d3971df888532363eb76eb19e172ebdc54c1ea6a4"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/3_4.xwmc",
-      "tam": 119518,
-      "sha256": "4e0b167089358b11d0ae409e5e0be982635b73ee806aa82708e0c0c6a5ea04ea"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/null/mw$-1606166702/cache_1/3_5.xwmc",
-      "tam": 80836,
-      "sha256": "77c8f6e722619e557b3a07b327d43e42d16037d9b51ac025e89d9fe397543a35"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/dimension_config.txt",
-      "tam": 46,
-      "sha256": "1f1fe2751ed3da73c80e64cf541eaa78033770143938c5b09f58e5b7fbf6d544"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/mw$-1606166702/-1_-1.zip",
-      "tam": 1754,
-      "sha256": "47fbb0e3d16aad1fe85917cbb1b61155f0fbee2b8fb595c3417bddc81d9bb625"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/mw$-1606166702/-1_0.zip",
-      "tam": 3196,
-      "sha256": "d216bd32f5c9fa32641f282a2b89b72af1671678c9948eff9c7ade4b91792d27"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/mw$-1606166702/0_-1.zip",
-      "tam": 28206,
-      "sha256": "6235f306e779dbf650d46662edf80c8d9dc271b7312bcdfbc900563049f0c136"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/mw$-1606166702/0_0.zip",
-      "tam": 27211,
-      "sha256": "6a5cf906467636a258d1a233b9f655d805c19b3f459603f89ece8b5afffb13d6"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/mw$-1606166702/cache_1/-1_-1.xwmc",
-      "tam": 3217,
-      "sha256": "011bdb4af49b386502dfa96399e90df72a6caa45531d62d49052222e9e2477f3"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/mw$-1606166702/cache_1/-1_0.xwmc.outdated",
-      "tam": 6360,
-      "sha256": "64e1dfc8844581c35f8374c73cecb3da77b361214c77cc20f36e5624fbc80971"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/mw$-1606166702/cache_1/0_-1.xwmc",
-      "tam": 46611,
-      "sha256": "91e827fd63b5c3b421a1ec8cbcb6327059623adc7d7581761682e4379eb45215"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/ruleta$limbo/mw$-1606166702/cache_1/0_0.xwmc.outdated",
-      "tam": 52228,
-      "sha256": "8c9708a5393da10c0ff9090cca373dc118b111da6e92e37f0f1d3dcadea98ecd"
-    },
-    {
-      "ruta": "xaero/world-map/Multiplayer_modsPS.exaroton.me/server_config.txt",
-      "tam": 292,
-      "sha256": "27e512b622e3b07302d1c5700afc1681a5f330e65975b373c114b7378e39eba9"
-    },
-    {
-      "ruta": "xaero/world-map/New World/null/dimension_config.txt",
-      "tam": 53,
-      "sha256": "ba583361beeea8e14375f9f82abce882f3e0fae27497c2ff449121938087c41a"
-    },
-    {
-      "ruta": "xaero/world-map/New World/server_config.txt",
-      "tam": 247,
-      "sha256": "bd07cf5e7e8b15ea02b47a091c02971f44a6b3c1eac2ae9d8841715bae3f7671"
-    },
-    {
-      "ruta": "xaero/world-map/New World (1)/dedsafio$dulce_azar/dimension_config.txt",
-      "tam": 53,
-      "sha256": "3e5f092677cd2d490999e2d29a3e6e512ba0598ca882ffc80daa255983cb8c61"
-    },
-    {
-      "ruta": "xaero/world-map/New World (1)/null/dimension_config.txt",
-      "tam": 53,
-      "sha256": "ba583361beeea8e14375f9f82abce882f3e0fae27497c2ff449121938087c41a"
-    },
-    {
-      "ruta": "xaero/world-map/New World (1)/ruleta$limbo/dimension_config.txt",
-      "tam": 46,
-      "sha256": "1f1fe2751ed3da73c80e64cf541eaa78033770143938c5b09f58e5b7fbf6d544"
-    },
-    {
-      "ruta": "xaero/world-map/New World (1)/server_config.txt",
-      "tam": 247,
-      "sha256": "bd07cf5e7e8b15ea02b47a091c02971f44a6b3c1eac2ae9d8841715bae3f7671"
-    },
-    {
-      "ruta": "xaero/world-map/New World (1)/supernova$infinite_castle/dimension_config.txt",
-      "tam": 59,
-      "sha256": "e746087f178b18e18f83585963153ce400952b7258bd6469b0901836fcfaeb01"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/dedsafio$dulce_azar/cache_1/-1_-1.xwmc.outdated",
-      "tam": 133325,
-      "sha256": "4c98b5e520367015563b8cbad6ffda4ec0340a6286840085117a32d276e1b202"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/dedsafio$dulce_azar/cache_1/-1_0.xwmc.outdated",
-      "tam": 60480,
-      "sha256": "9f44a75d28f0030cf0fcd9055ef61eb784102867365142ce5161d11799150d66"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/dedsafio$dulce_azar/cache_1/0_-1.xwmc.outdated",
-      "tam": 100310,
-      "sha256": "cd33a52632ac07883c768c808317fe0b80e5bf840b9a3bb6848e2a9d57ff8cf6"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/dedsafio$dulce_azar/cache_1/0_0.xwmc.outdated",
-      "tam": 106867,
-      "sha256": "505015cefb8d1ef659b867d926d2c11ed0411b3a611cb18797cd40001c022b6d"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/dedsafio$dulce_azar/dimension_config.txt",
-      "tam": 53,
-      "sha256": "3e5f092677cd2d490999e2d29a3e6e512ba0598ca882ffc80daa255983cb8c61"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/null/cache_1/-1_-1.xwmc.outdated",
-      "tam": 314224,
-      "sha256": "52a33351169a7a54da958bc297b8050bd405ea43ef8a9d57df9ad0b92c99b08b"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/null/cache_1/-1_-2.xwmc",
-      "tam": 27798,
-      "sha256": "2fce85aa0c0965cc3bfd35c01090c9a2c10134c92cbd4c597a095f6a2e5a9011"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/null/cache_1/0_-1.xwmc",
-      "tam": 75387,
-      "sha256": "c3c3cde5164e49cdf7bb78f5ee697959380e08b0582b0f2c7b8f5a6bd381588e"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/null/dimension_config.txt",
-      "tam": 53,
-      "sha256": "ba583361beeea8e14375f9f82abce882f3e0fae27497c2ff449121938087c41a"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/ruleta$limbo/cache_1/-1_-1.xwmc",
-      "tam": 71976,
-      "sha256": "2f67710a5671d9e4598fded1b129adf656925e328d0681409201cff72c0f5371"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/ruleta$limbo/cache_1/-1_0.xwmc.outdated",
-      "tam": 47741,
-      "sha256": "e1ccd794c4dd011c0f5056f90ca7bf28fc28ee645625cc546c40e3e29c4a9983"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/ruleta$limbo/cache_1/-1_1.xwmc.outdated",
-      "tam": 102434,
-      "sha256": "abada936b22471a44ef23fa76c7f7aa3c77157fede29314ea96f8a5789a49c56"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/ruleta$limbo/cache_1/0_-1.xwmc",
-      "tam": 89129,
-      "sha256": "fca67b05cf8879739ef1a7aa62e26c7be164466eb8851eaab4bee0b3824b135c"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/ruleta$limbo/cache_1/0_0.xwmc",
-      "tam": 102931,
-      "sha256": "569eb27e80f722f47593d212ae4603d8f02b974a5f9cf52295713de249cd29b8"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/ruleta$limbo/cache_1/0_1.xwmc",
-      "tam": 131953,
-      "sha256": "898fadb369a95f1966233d0d9fe26a99183ab73d64ece16ab1320bcf79bde1ae"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/ruleta$limbo/dimension_config.txt",
-      "tam": 46,
-      "sha256": "1f1fe2751ed3da73c80e64cf541eaa78033770143938c5b09f58e5b7fbf6d544"
-    },
-    {
-      "ruta": "xaero/world-map/New World (2)/server_config.txt",
-      "tam": 247,
-      "sha256": "bd07cf5e7e8b15ea02b47a091c02971f44a6b3c1eac2ae9d8841715bae3f7671"
     }
   ]
 }
