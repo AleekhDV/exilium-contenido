@@ -1,0 +1,2 @@
+caveModeType:1
+dimensionTypeId:supernova:infinite_castle

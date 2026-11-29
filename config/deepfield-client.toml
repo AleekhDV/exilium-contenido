@@ -1,0 +1,45 @@
+#How the film and the launch look.
+[visuals]
+	#Film quality. AUTO picks a preset from your graphics card.
+	#Allowed Values: AUTO, LOW, MEDIUM, HIGH, ULTRA
+	quality = "AUTO"
+	#Lower the film's internal resolution automatically if the frame rate drops.
+	dynamicResolution = true
+	#Strength of camera shake during launch, 0 = none.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	cameraShake = 1.0
+	#Photosensitivity: replace bright flashes with gentle fades.
+	reduceFlashes = false
+	#Use cinematic camera shots during the countdown and climb.
+	cinematicCamera = true
+	#Physically correct black hole disk (one side brighter from Doppler beaming).
+	physicalDisk = true
+	#Amount of launch smoke.
+	# Default: 1.0
+	# Range: 0.25 ~ 2.0
+	smokeDensity = 1.0
+
+#Text, bars and sound during the film.
+[overlay]
+	#Show flight telemetry (time, altitude, speed).
+	telemetry = true
+	#Show mission call-outs and story lines.
+	subtitles = true
+	#Widescreen black bars during cinematic shots.
+	letterbox = true
+	#Size of the launch and film HUD. 1.0 scales with the window like a film.
+	# Default: 1.0
+	# Range: 0.6 ~ 1.6
+	hudScale = 1.0
+	#Volume of the film's music and effects (also follows the Master slider).
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	filmVolume = 1.0
+	#Music during the countdown: VARY takes turns between three cues (never the same twice running), FIRST plays it only on your first launch of a session, OFF is silence.
+	#Allowed Values: VARY, FIRST, OFF
+	launchMusic = "VARY"
+	#Now and then, quiet music of its own on each world (uses the game's Music volume).
+	worldMusic = true
+	#Fight music when a boss is near.
+	bossMusic = true

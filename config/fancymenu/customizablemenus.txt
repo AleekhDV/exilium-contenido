@@ -1,0 +1,68 @@
+type = customizablemenus
+
+net.minecraft.class_526 {
+}
+
+net.minecraft.class_446 {
+}
+
+net.minecraft.class_443 {
+}
+
+net.minecraft.class_458 {
+}
+
+net.minecraft.class_426 {
+}
+
+net.minecraft.class_442 {
+}
+
+net.minecraft.class_405 {
+}
+
+net.minecraft.class_412 {
+}
+
+net.minecraft.class_500 {
+}
+
+net.minecraft.class_419 {
+}
+
+net.minecraft.class_434 {
+}
+
+de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen {
+}
+
+net.minecraft.class_435 {
+}
+
+net.minecraft.class_3928 {
+}
+
+com.supernova.client.ExiliumNewsScreen {
+}
+
+net.minecraft.class_6599 {
+}
+
+net.minecraft.class_4288 {
+}
+
+net.minecraft.class_424 {
+}
+
+com.terraformersmc.modmenu.gui.ModsScreen {
+}
+
+net.minecraft.class_525 {
+}
+
+net.minecraft.class_410 {
+}
+
+net.minecraft.class_429 {
+}
+

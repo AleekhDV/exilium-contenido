@@ -1,0 +1,50 @@
+{
+  "volumen": 1.0,
+  "ver_ruleta": true,
+  "ver_escenas": true,
+  "ver_cielo": true,
+  "ver_tinte": true,
+  "temblor_camara": true,
+  "ver_aviso": true,
+  "ver_temporizador": true,
+  "animaciones_jugador": true,
+  "nubes_meteoritos": 1,
+  "auroras_limbo": 2,
+  "humo_calidad": 2,
+  "avisos_recoger": true,
+  "numeros_dano": true,
+  "hotbar_animada": true,
+  "barra_experiencia_animada": true,
+  "efectos_mesas": true,
+  "menu_principal": true,
+  "menu_pausa": true,
+  "ver_luz_color": true,
+  "marcos_internet": true,
+  "ffmpeg": "",
+  "ytdlp": "",
+  "servidor": "161.129.183.234:25565",
+  "servidor_nombre": "DEDsafio4FAN",
+  "diario_en_g": true,
+  "ver_mi_nombre": true,
+  "emotes_rueda": [
+    [
+      "guitarra",
+      "poder_anime",
+      "patinar",
+      "pancito",
+      "ascension_end",
+      "abrazar_gato",
+      "67"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "emotes_teclas": {}
+}

@@ -1,0 +1,134 @@
+{
+  "enabled": {
+    "value": "ON"
+  },
+  "showHudFps": {
+    "value": "ON"
+  },
+  "downscale": {
+    "value": "OFF"
+  },
+  "fastFboBlit": {
+    "value": "ON"
+  },
+  "numberOfPasses": 3,
+  "maxFps": 60,
+  "screenMaxFps": 20,
+  "map": {
+    "hand": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "camera_overlays": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "crosshair": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "hotbar": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "experience_level": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "effects": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "boss_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "sleep_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "demo_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "debug_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "scoreboard": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "overlay_message": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "title": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "chat": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "tab_list": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "subtitle_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "saving_indicator": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "unknown_element": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "org_yaml_snakeyaml": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "dreamdisplays": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "dulceazar": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "xaeroworldmap": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "supernova": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    }
+  }
+}

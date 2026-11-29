@@ -1,0 +1,22 @@
+{
+  "radius": 700,
+  "shockwaveDamage": 200.0,
+  "shockwaveSpeed": 400.0,
+  "delaySeconds": 7.7,
+  "starPhaseSeconds": 20.0,
+  "visualBurstSpeed": 10.0,
+  "blackHoleEnabled": true,
+  "blackHoleDurationSeconds": 38,
+  "blackHolePull": 0.7,
+  "blackHolePullRange": 700,
+  "singularityDamage": 2.0,
+  "remnantDamage": 0.0,
+  "remnantIntervalTicks": 20,
+  "remnantDurationSeconds": 0,
+  "destroyTerrain": true,
+  "terrainRadius": 120,
+  "terrainDepth": 6,
+  "breakBedrock": false,
+  "onlyPlayers": true,
+  "screenShake": true
+}

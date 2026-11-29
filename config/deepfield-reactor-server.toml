@@ -1,0 +1,10 @@
+[reactor]
+	#Protect the world from reactor meltdowns: no crater, no fires, no fallout.
+	#A reactor that would melt down shuts itself down instead, and the fuel in it is ruined.
+	protectBlocks = false
+	#A meltdown leaves a radiation zone that hurts players without radiation shielding and fades over a few hours.
+	fallout = true
+	#Players this close to a reactor in trouble hear its alarm and get its warnings.
+	# Default: 96
+	# Range: 16 ~ 512
+	alarmRange = 96

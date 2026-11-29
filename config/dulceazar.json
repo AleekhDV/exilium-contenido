@@ -1,0 +1,18 @@
+{
+  "configVersion": 2,
+  "spawnX": -70.5,
+  "spawnY": -2.0,
+  "spawnZ": -20.5,
+  "spawnSpread": 4.0,
+  "sunYaw": 0.0,
+  "sunElevation": 3.0,
+  "movieElevation": 20.0,
+  "movieWidthDegrees": 60.0,
+  "tsunamiAtSeconds": 303.3,
+  "waveVersion": 4,
+  "waveForward": 112.5,
+  "waveSide": 0.0,
+  "waveHeight": 28.0,
+  "waveLength": 600.0,
+  "waveSpeed": 3.4
+}

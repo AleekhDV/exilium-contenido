@@ -1,0 +1,170 @@
+{
+  "meteoritos": {
+    "solos": true,
+    "cada": 20,
+    "cerca": 90,
+    "crater": true,
+    "fuego": true,
+    "golpe": true,
+    "dano": 20.0
+  },
+  "mensajes": {
+    "rojo": {
+      "titulo": "RULETA {COLOR}:",
+      "texto": "El jugador {jugador} giró la ruleta y salió {COLOR}.",
+      "mostrar": true,
+      "aviso": true,
+      "tiempo": "00:00"
+    },
+    "rosa": {
+      "titulo": "RULETA {COLOR}:",
+      "texto": "El jugador {jugador} giró la ruleta y salió {COLOR}.",
+      "mostrar": true,
+      "aviso": true,
+      "tiempo": "00:00"
+    },
+    "morado": {
+      "titulo": "RULETA {COLOR}:",
+      "texto": "El jugador {jugador} giró la ruleta y salió {COLOR}.",
+      "mostrar": true,
+      "aviso": true,
+      "tiempo": "00:00"
+    },
+    "azul": {
+      "titulo": "RULETA {COLOR}:",
+      "texto": "El jugador {jugador} giró la ruleta y salió {COLOR}.",
+      "mostrar": true,
+      "aviso": true,
+      "tiempo": "00:00"
+    },
+    "cian": {
+      "titulo": "RULETA {COLOR}:",
+      "texto": "El jugador {jugador} giró la ruleta y salió {COLOR}.",
+      "mostrar": true,
+      "aviso": true,
+      "tiempo": "00:00"
+    },
+    "verde": {
+      "titulo": "RULETA {COLOR}:",
+      "texto": "El jugador {jugador} giró la ruleta y salió {COLOR}.",
+      "mostrar": true,
+      "aviso": true,
+      "tiempo": "00:00"
+    },
+    "amarillo": {
+      "titulo": "RULETA {COLOR}:",
+      "texto": "El jugador {jugador} giró la ruleta y salió {COLOR}.",
+      "mostrar": true,
+      "aviso": true,
+      "tiempo": "00:00"
+    },
+    "naranja": {
+      "titulo": "RULETA {COLOR}:",
+      "texto": "El jugador {jugador} giró la ruleta y salió {COLOR}.",
+      "mostrar": true,
+      "aviso": true,
+      "tiempo": "00:00"
+    }
+  },
+  "reviil": {
+    "titulo": "MOMENTO REVIIL:",
+    "mensaje": "xd",
+    "tiempo": "00:20",
+    "mostrar_mensaje": true,
+    "mostrar_aviso": true,
+    "nivel_temblor": 1,
+    "cielo_espera": 11.1,
+    "cielo_cubrir": 60.0,
+    "cielo_despejar": 15.0,
+    "cielo_animacion": 3,
+    "grieta_rayo": 3.6,
+    "grieta_abrir": 1.2,
+    "grieta_cerrar": 1.5,
+    "grieta_grados": 100.0,
+    "ceguera": false,
+    "ceguera_segundos": 30,
+    "sin_regeneracion": true,
+    "vida_oculta": true,
+    "gas": false,
+    "gas_capa": -1,
+    "gas_lado": "abajo",
+    "gas_dano": 2,
+    "gas_dura": "00:00",
+    "bunker": true,
+    "rayo_dano": 6,
+    "rayo_cada": 5,
+    "rayo_dura": "00:00",
+    "creeper_vida": 1,
+    "creeper_electrico": true
+  },
+  "nutria": {
+    "titulo": "MOMENTO NUTRIA:",
+    "mensaje": "¡El Momento Nutria ha llegado! Los Guardianes y las Nutrias han preparado un juego especial para competir por una jugosa recompensa. Al finalizar el contador, serán teletransportados a la Isla de las Nutrias.",
+    "tiempo": "03:00",
+    "mostrar_mensaje": true,
+    "mostrar_aviso": true
+  },
+  "aldeano_phora": {
+    "usos": 16,
+    "eficiencia_minima": 50,
+    "tradeos_por_nivel": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "experiencia_niveles": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "descuento_maximo": 20,
+    "experiencia_descuento": 10,
+    "costo_regenerar": 2
+  },
+  "dificultad": {
+    "ojos_segundos": 1
+  },
+  "hermandades": {
+    "firmas_minimas": 1
+  },
+  "luz": {
+    "alcance_maximo": 64,
+    "ms_por_tick": 10,
+    "max_puntos": 100000
+  },
+  "inventarios": {
+    "cada_minutos": 10,
+    "muertes": 10,
+    "automaticas": 3,
+    "a_mano": 10,
+    "antes_de_devolver": 5
+  },
+  "tormenta": {
+    "tornado_jala_lejos": 110.0,
+    "tornado_vueltas": 3.5,
+    "creepers_cada": 30.0,
+    "bunker_dano": 4.0
+  },
+  "limbo": {
+    "dano": 4.0
+  },
+  "supernova": {
+    "onda_dano": 100.0,
+    "onda_alcance": 800.0
+  },
+  "eclipse": {
+    "halo_oscuro": 0.4,
+    "herobrine_cuantos": 8.0,
+    "herobrine_cada": 1.0,
+    "herobrine_dano": 10.0,
+    "herobrine_lejos": 20.0,
+    "herobrine_rapido": 0.48
+  }
+}
