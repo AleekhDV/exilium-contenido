@@ -2,41 +2,6 @@
   "version": "1.0.0",
   "archivos": [
     {
-      "ruta": "config/ad_astra-client.jsonc",
-      "tam": 663,
-      "sha256": "ce459db42b101429a6e167de3199b2b19a81ef677548bb9a32dcde44cc63dbf3"
-    },
-    {
-      "ruta": "config/ad_astra.jsonc",
-      "tam": 3634,
-      "sha256": "fad4ca69e7da7c29736145c867bbe17eb414cf20cff2bbdd490dd32b78cafb08"
-    },
-    {
-      "ruta": "config/deepfield-client.toml",
-      "tam": 1664,
-      "sha256": "c89df45f196caeefd2baca491d1c91fd5cc0d5837301a56bf5d24910bd5075e0"
-    },
-    {
-      "ruta": "config/deepfield-fx-client.toml",
-      "tam": 410,
-      "sha256": "8ced8aec25cfe8825950169b8cca7143079ba023b222b1a73ba61300c193376b"
-    },
-    {
-      "ruta": "config/deepfield-reactor-server.toml",
-      "tam": 471,
-      "sha256": "13d8aca02a8894dbb230990aed3e7820547bd93bc263fef2b1d734be61898706"
-    },
-    {
-      "ruta": "config/deepfield-server.toml",
-      "tam": 1167,
-      "sha256": "efd766dcb0c5254d0418e747249d4a6b706abb2cca9e8832bc3e334e3c12cbf4"
-    },
-    {
-      "ruta": "config/deepfield-ui.properties",
-      "tam": 150,
-      "sha256": "4fa2c9ca168de35be6b1fa6eae44190b1c67262ecf1fabe388d621f00803cf42"
-    },
-    {
       "ruta": "config/dreamdisplays/config.toml",
       "tam": 4856,
       "sha256": "33aab22ba1af1f6dd8e0c669a7ac367e89f5dce3c0e78590acd4a461740d238a"
@@ -122,34 +87,14 @@
       "sha256": "725d20d58fdc6377a5e092937c753f30f6b0c9012113a122e034c6eed29af45f"
     },
     {
-      "ruta": "config/dulceazar_returns.json",
-      "tam": 2,
-      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
-    },
-    {
-      "ruta": "config/dulceazar_volume.json",
-      "tam": 69,
-      "sha256": "4840b4be5fe4590b37f3474e9f593bce24418c32dc39453afa29f7ce3893cb08"
-    },
-    {
       "ruta": "config/entityculling.json",
       "tam": 2248,
       "sha256": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
     },
     {
-      "ruta": "config/exilium-news-server.json",
-      "tam": 226,
-      "sha256": "d950556ffaac00427fcaf882261f69a76a70db51a2c786afb61a6ac88fa1af9f"
-    },
-    {
-      "ruta": "config/exilium-news.json",
-      "tam": 90,
-      "sha256": "de27bac91ec71a29779aa5f568db38b84cde12d13f31a64e02f3e52489ea5025"
-    },
-    {
       "ruta": "config/fabric/indigo-renderer.properties",
       "tam": 290,
-      "sha256": "d79c07196c0b5e8e3aaa3f76de5b9698e30c2e6b7cb533e2dcce9b1b6e3cb25d"
+      "sha256": "e20ce77f376120af1928efd388ec39c450c09172721cfda941f1a0f6ba6774ab"
     },
     {
       "ruta": "config/fancymenu/assets/desconectarse.png",
@@ -198,8 +143,8 @@
     },
     {
       "ruta": "config/fancymenu/customizablemenus.txt",
-      "tam": 744,
-      "sha256": "bc5c0eb737bc3868570626b5cae21962c1a3867223676cf2c37c3d95ae494a46"
+      "tam": 837,
+      "sha256": "7c4bd6d5d714f677c24acbc0d32d43da2f899aa3dec72eebe2d9276c5204b246"
     },
     {
       "ruta": "config/fancymenu/customization/drippy_loading_overlay_layout.txt",
@@ -243,8 +188,8 @@
     },
     {
       "ruta": "config/fancymenu/options.txt",
-      "tam": 4400,
-      "sha256": "267ac410b7ef494a4ddea6e230bfd31f45f111a5f2fcf2bd4ee3201f8bf2c694"
+      "tam": 4399,
+      "sha256": "486337a79518ca800d11909a69d427fb31e89b0b5562ce7f72add6f90ff7c568"
     },
     {
       "ruta": "config/fancymenu/ui_themes/cherry_blossom.json",
@@ -302,16 +247,6 @@
       "sha256": "a2091a291309db8920c8a80e913ed31c24c29687d8cd25ac18076ad85a90ddb8"
     },
     {
-      "ruta": "config/forgeconfigapiport.toml",
-      "tam": 523,
-      "sha256": "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450"
-    },
-    {
-      "ruta": "config/gnetum.json",
-      "tam": 2062,
-      "sha256": "7aaadc00bfad2d22598b78642ba5b08963544e4f6d1e6737b25d49a48a6203f0"
-    },
-    {
       "ruta": "config/immediatelyfast.json",
       "tam": 1114,
       "sha256": "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
@@ -342,50 +277,20 @@
       "sha256": "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
     },
     {
-      "ruta": "config/lootbeams/config.json",
-      "tam": 3656,
-      "sha256": "6182c8ca80b68b151eadaef50a7ce4137755024c7aaad95f15bf41e5505bf6da"
-    },
-    {
-      "ruta": "config/lootbeams/presets/EXILIUM.json",
-      "tam": 3638,
-      "sha256": "9686e41afa5aad6e2a105d672f7f5e8785cabf0b5cf00adc7bde80f02879fad3"
-    },
-    {
-      "ruta": "config/mcef/mcef.properties",
-      "tam": 139,
-      "sha256": "1fec77356d5fc3a6e90cce1ac72f4fe950170259b498c8f6275d73811412090c"
-    },
-    {
-      "ruta": "config/mobspawncontroller/rules.json",
-      "tam": 2,
-      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
-    },
-    {
       "ruta": "config/modmenu.json",
       "tam": 840,
       "sha256": "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b",
       "inicial": true
     },
     {
-      "ruta": "config/resourceful-config-web.json",
-      "tam": 196,
-      "sha256": "79047fd3ea631644068d2442987432a88fc299994cdb21b1f3caecb0fef80282"
-    },
-    {
-      "ruta": "config/ruleta/tab/logo.png",
-      "tam": 205751,
-      "sha256": "9eb098d4a477a5042a878381287351231d23adeec88ca85bae15e2b062f0478c"
-    },
-    {
       "ruta": "config/ruleta.json",
-      "tam": 3944,
-      "sha256": "b92f1b1ad7d21408c0641be9ad0db8309bc252e78ee9dc1ccebaf9fb50352340"
+      "tam": 350,
+      "sha256": "4b40ded57ebb0e8a3f8e91bc5cefe2e494404a1d125c4c41cb4a0909623e5355"
     },
     {
       "ruta": "config/ruleta_cliente.json",
-      "tam": 945,
-      "sha256": "c67c3bef3203a346d0ef6f80e1533b88cf458ba9c5e37e57f2700ba31979b380"
+      "tam": 839,
+      "sha256": "a3bb37cd27da4fabe06bbba8e334c6d51b8f339b58187c6dd4afe924f383f5c9"
     },
     {
       "ruta": "config/sodium-mixins.properties",
@@ -394,29 +299,14 @@
     },
     {
       "ruta": "config/sodium-options.json",
-      "tam": 758,
-      "sha256": "b4e3ac4a4ccc51160690b8727fd9d9536a31287279b052efe780b0dac486e2b6",
+      "tam": 762,
+      "sha256": "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f",
       "inicial": true
     },
     {
       "ruta": "config/supernova.json",
-      "tam": 523,
-      "sha256": "b23be506b5d947b1f776d4bef7572de081cb015b65d32134640815556eb2ed93"
-    },
-    {
-      "ruta": "config/supernova_castle_loot.json",
-      "tam": 959,
-      "sha256": "dc4902b24968bcc71b1f664b2a998292daba08dbf284638dc9c684751934617c"
-    },
-    {
-      "ruta": "config/tia.json",
-      "tam": 51,
-      "sha256": "ac66e81f4172c8398fcfd2024394518286abead79613e9df41631f409e0a45bc"
-    },
-    {
-      "ruta": "config/tiny_pickup_animation.json",
-      "tam": 693,
-      "sha256": "199b678ecd9081731780075e14244190cf81597f718452e0388351ea7990d486"
+      "tam": 524,
+      "sha256": "cdbc8f9d403cb2d7580f3d550054943f741e5717c4190e0306bc37612375555f"
     },
     {
       "ruta": "config/transition.json",
@@ -448,8 +338,8 @@
     },
     {
       "ruta": "config/voicechat/voicechat-client.properties",
-      "tam": 5106,
-      "sha256": "d67ea4f40efb9da19cf44785922f944c0fc38a44fcd979f365fff1cf36548984",
+      "tam": 5063,
+      "sha256": "896f2bf5445be66592d10ad3467fa5832841256f5107abee81185a8072780bb2",
       "inicial": true
     },
     {
@@ -465,8 +355,8 @@
     },
     {
       "ruta": "config/watermedia.toml",
-      "tam": 8369,
-      "sha256": "c167ad90e6fc2b409c7683dbeac88cbfd85849b90f8df13b5446c1203c1c510c"
+      "tam": 8017,
+      "sha256": "7826bfd3bb335d0a87f109f8dedda71c3ddba4838b6e720d90eb3db9ccc5ac85"
     },
     {
       "ruta": "config/xaero/lib/client.cfg",

@@ -1,9 +1,0 @@
-#How many particles the effects and the weather spawn: OFF, LOW, MEDIUM or HIGH. LOW suits weak PCs.
-#Allowed Values: OFF, LOW, MEDIUM, HIGH
-density = "MEDIUM"
-#How far away effects still draw (multiplied by the density's own reach).
-# Default: 1.0
-# Range: 0.5 ~ 2.0
-distance = 1.0
-#Thunder and distant blasts arrive after the time sound takes to travel through each world's air.
-delayedSound = true

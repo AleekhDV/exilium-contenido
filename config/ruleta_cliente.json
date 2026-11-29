@@ -28,22 +28,13 @@
   "ver_mi_nombre": true,
   "emotes_rueda": [
     [
-      "guitarra",
-      "poder_anime",
-      "patinar",
-      "pancito",
-      "ascension_end",
-      "abrazar_gato",
-      "67"
-    ],
-    [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "beso",
+      "saludar",
+      "aplaudir",
+      "dab",
+      "griddy",
+      "mortal",
+      "si"
     ]
   ],
   "emotes_teclas": {}

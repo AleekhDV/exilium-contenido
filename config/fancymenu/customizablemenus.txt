@@ -66,3 +66,9 @@ net.minecraft.class_410 {
 net.minecraft.class_429 {
 }
 
+net.minecraft.class_8032 {
+}
+
+net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen {
+}
+
