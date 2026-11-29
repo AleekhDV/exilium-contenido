@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "archivos": [
     {
       "ruta": "config/dreamdisplays/config.toml",
@@ -183,8 +183,8 @@
     },
     {
       "ruta": "config/fancymenu/options.txt",
-      "tam": 4398,
-      "sha256": "438f8a955752ac154f8a1ac27ef8e8eca4260018371564139a13a8610cc6915b"
+      "tam": 4399,
+      "sha256": "486337a79518ca800d11909a69d427fb31e89b0b5562ce7f72add6f90ff7c568"
     },
     {
       "ruta": "config/fancymenu/ui_themes/cherry_blossom.json",
